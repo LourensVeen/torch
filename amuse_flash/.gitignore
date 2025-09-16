@@ -1,0 +1,12 @@
+*.o
+*.mod
+*worker*
+__pycache__
+
+src/*
+!src/Makefile
+
+support/autom4te.cache
+support/config.mk
+support/config.status
+
